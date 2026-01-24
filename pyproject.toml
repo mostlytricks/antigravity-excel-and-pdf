@@ -1,0 +1,14 @@
+[project]
+name = "adk-data-analyst"
+version = "0.1.0"
+description = "A data analyst agent using Google ADK, pandas, and fpdf2."
+dependencies = [
+    "google-adk",
+    "pandas",
+    "openpyxl",
+    "fpdf2",
+    "python-dotenv"
+]
+
+[tool.uv]
+managed = true
